@@ -31,14 +31,8 @@ const PROPOSAL_WHATSAPP_URL = waLink(
 const NO_FEE_WHATSAPP_URL = waLink(
   "Olá! Vim pelo site da Salubritá e quero solicitar uma proposta para a parceria de exames ocupacionais sem mensalidade.",
 );
-const EXAMS_WHATSAPP_URL = waLink(
-  "Olá! Vim pelo site da Salubritá e quero saber quais exames ocupacionais a minha empresa precisa na parceria com a clínica ocupacional.",
-);
 const DOUBTS_WHATSAPP_URL = waLink(
   "Olá! Vim pelo site da Salubritá e quero tirar dúvidas sobre a parceria de exames ocupacionais.",
-);
-const COMPLIANCE_WHATSAPP_URL = waLink(
-  "Olá! Vim pelo site da Salubritá e quero verificar se os exames ocupacionais da minha empresa estão em conformidade com a NR-07 (PCMSO).",
 );
 
 export const Route = createFileRoute("/")({
@@ -49,7 +43,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Clínica parceira para os exames ocupacionais da sua empresa, em conformidade com a NR-07 (PCMSO): alto padrão de qualidade, agilidade e sem mensalidade — pague apenas pelos exames realizados, com preço competitivo. Solicite uma proposta à Salubritá.",
+          "Clínica parceira para os exames ocupacionais da sua empresa: alto padrão de qualidade, agilidade e sem mensalidade — pague apenas pelos exames realizados, com preço competitivo. Solicite uma proposta à Salubritá.",
       },
       {
         property: "og:title",
@@ -58,7 +52,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Clínica parceira para os exames ocupacionais da sua empresa, em conformidade com a NR-07 (PCMSO): alto padrão de qualidade, agilidade e sem mensalidade — pague apenas pelos exames realizados, com preço competitivo. Solicite uma proposta à Salubritá.",
+          "Clínica parceira para os exames ocupacionais da sua empresa: alto padrão de qualidade, agilidade e sem mensalidade — pague apenas pelos exames realizados, com preço competitivo. Solicite uma proposta à Salubritá.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -66,7 +60,7 @@ export const Route = createFileRoute("/")({
       {
         name: "twitter:description",
         content:
-          "Clínica parceira para os exames ocupacionais da sua empresa, em conformidade com a NR-07 (PCMSO): alto padrão de qualidade, agilidade e sem mensalidade — pague apenas pelos exames realizados, com preço competitivo. Solicite uma proposta à Salubritá.",
+          "Clínica parceira para os exames ocupacionais da sua empresa: alto padrão de qualidade, agilidade e sem mensalidade — pague apenas pelos exames realizados, com preço competitivo. Solicite uma proposta à Salubritá.",
       },
     ],
     links: [{ rel: "canonical", href: "/" }],
@@ -284,7 +278,6 @@ function ExamOptions() {
           <div className="mt-5 text-center"><WhatsAppButton href={NO_FEE_WHATSAPP_URL} label="Solicitar proposta sem mensalidade" className="max-sm:w-full" /></div>
         </div>
         <p className="mx-auto mt-5 max-w-4xl text-center text-sm font-semibold text-brand-teal-deep">Parceria sem mensalidade, com pagamento apenas pelos exames realizados.</p>
-        <div className="mt-9 text-center"><WhatsAppButton href={EXAMS_WHATSAPP_URL} label="Descobrir os exames que minha empresa precisa" /></div>
       </div>
     </section>
   );
@@ -532,19 +525,6 @@ function SocialProof() {
   );
 }
 
-function Compliance() {
-  return (
-    <section id="nr-07" className="bg-brand-tint py-16 lg:py-24">
-      <div className="mx-auto max-w-4xl px-4 text-center sm:px-6">
-        <p className="text-sm font-bold text-brand-teal uppercase">Conformidade com a NR-07</p>
-        <h2 className="mt-2 text-3xl font-extrabold text-foreground sm:text-4xl">Sua empresa está em dia com o PCMSO?</h2>
-        <p className="mx-auto mt-5 text-lg leading-relaxed text-muted-foreground">A NR-07 exige que toda empresa mantenha um Programa de Controle Médico de Saúde Ocupacional (PCMSO) atualizado, com exames admissionais, periódicos, de retorno ao trabalho, de mudança de função e demissionais realizados dentro do prazo, e com o ASO (Atestado de Saúde Ocupacional) emitido e registrado corretamente no eSocial. Inconsistências entre o PCMSO e os exames realizados podem gerar autuação. A clínica parceira da Salubritá cuida de todo esse ciclo, com agilidade no agendamento e emissão do ASO, para manter sua empresa em conformidade sem custo fixo mensal.</p>
-        <div className="mt-8"><WhatsAppButton href={COMPLIANCE_WHATSAPP_URL} label="Verificar a conformidade do meu PCMSO" /></div>
-      </div>
-    </section>
-  );
-}
-
 function TrustSeals() {
   const seals = [
     "Responsável técnico: [PREENCHER: nome e CRM]",
@@ -564,45 +544,6 @@ function TrustSeals() {
   );
 }
 
-function LeadMagnet() {
-  const [sent, setSent] = useState(false);
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const message = [
-      "Olá! Vim pelo site da Salubritá e quero receber o checklist de exames obrigatórios pela NR-07.",
-      "",
-      `Nome: ${String(data.get("nome") ?? "")}`,
-      `E-mail: ${String(data.get("email") ?? "")}`,
-      `Empresa: ${String(data.get("empresa") ?? "")}`,
-    ].join("\n");
-    setSent(true);
-    window.open(waLink(message), "_blank", "noopener,noreferrer");
-  }
-  const inputClass = "mt-1.5 min-h-11 w-full rounded-lg border border-input bg-background px-3 py-2 text-foreground outline-none transition focus:border-brand-teal focus:ring-2 focus:ring-brand-teal/20";
-  return (
-    <section id="checklist" className="bg-brand-tint-blue/50 py-16 lg:py-20">
-      <div className="mx-auto grid max-w-5xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
-        <div>
-          <p className="text-sm font-bold text-brand-teal uppercase">Para quem ainda está avaliando</p>
-          <h2 className="mt-2 text-3xl font-extrabold text-foreground sm:text-4xl">Baixe o checklist de exames obrigatórios pela NR-07</h2>
-          <p className="mt-4 text-lg leading-relaxed text-muted-foreground">Descubra quais exames ocupacionais sua empresa precisa realizar em cada etapa — admissional, periódico, mudança de função, retorno ao trabalho e demissional — e evite inconsistências no PCMSO.</p>
-          <p className="mt-3 text-xs text-muted-foreground">[PREENCHER: definir se o envio do checklist será automático por e-mail ou manual pela equipe]</p>
-        </div>
-        <form onSubmit={handleSubmit} className="rounded-xl bg-card p-5 shadow-xl sm:p-7">
-          <div className="grid gap-4">
-            <label className="text-sm font-semibold">Nome<input className={inputClass} name="nome" autoComplete="name" maxLength={100} required /></label>
-            <label className="text-sm font-semibold">E-mail<input className={inputClass} name="email" type="email" autoComplete="email" maxLength={254} required /></label>
-            <label className="text-sm font-semibold">Empresa<input className={inputClass} name="empresa" autoComplete="organization" maxLength={120} required /></label>
-          </div>
-          {sent ? <p role="status" className="mt-4 rounded-lg bg-brand-tint p-3 text-sm font-bold text-brand-teal-deep">Pedido enviado! Em breve você recebe o checklist.</p> : null}
-          <Button type="submit" className="mt-5 min-h-12 w-full bg-brand-teal-deep font-display text-base font-bold text-primary-foreground hover:bg-brand-teal-deep/90">Quero receber o checklist</Button>
-        </form>
-      </div>
-    </section>
-  );
-}
-
 function Index() {
-  return <div className="min-h-screen"><Header /><main><Hero /><Stats /><SocialProof /><Benefits /><Compliance /><ExamOptions /><CoverageSection /><Process /><FAQ /><LeadMagnet /><TrustSeals /><FinalCTA /></main><Footer /><FloatingWhatsApp /></div>;
+  return <div className="min-h-screen"><Header /><main><Hero /><Stats /><SocialProof /><Benefits /><ExamOptions /><CoverageSection /><Process /><FAQ /><TrustSeals /><FinalCTA /></main><Footer /><FloatingWhatsApp /></div>;
 }
