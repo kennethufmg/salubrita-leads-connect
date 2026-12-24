@@ -304,7 +304,7 @@ function CoverageSection() {
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Realize os exames ocupacionais da sua equipe nas nossas unidades próprias.</p>
             <ul className="mt-4 space-y-3 text-sm leading-relaxed text-muted-foreground">
               <li><strong className="text-brand-teal-deep">Belo Horizonte:</strong> R. Martim de Carvalho, 703 - 6° andar - Santo Agostinho, Belo Horizonte - MG, 30190-094</li>
-              <li><strong className="text-brand-teal-deep">Betim:</strong> v. Gov. Valadares, 540 - Centro, Betim - MG, 32600-126</li>
+              <li><strong className="text-brand-teal-deep">Betim:</strong> Avenida Governador Valadares, 540 - Centro, Betim - MG, 32600-126</li>
             </ul>
           </div>
         </div>
@@ -473,7 +473,7 @@ function Footer() {
           <p>Salubritá Saúde e Segurança no Trabalho LTDA</p>
           <p>CNPJ: 18.931.307/0001-71</p>
           <p className="mt-3"><strong>Belo Horizonte:</strong> R. Martim de Carvalho, 703 - 6° andar - Santo Agostinho, Belo Horizonte - MG, 30190-094</p>
-          <p className="mt-3"><strong>Betim:</strong> v. Gov. Valadares, 540 - Centro, Betim - MG, 32600-126</p>
+          <p className="mt-3"><strong>Betim:</strong> Avenida Governador Valadares, 540 - Centro, Betim - MG, 32600-126</p>
           <a href="mailto:comercial@salubrita.com.br" className="mt-3 inline-block break-all hover:text-brand-yellow">comercial@salubrita.com.br</a>
         </div>
         <div className="flex flex-col items-center gap-2 text-sm md:items-end">

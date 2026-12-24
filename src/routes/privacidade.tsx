@@ -49,7 +49,7 @@ function PrivacyPage() {
               Razão social: Salubritá Saúde e Segurança no Trabalho LTDA • CNPJ: 18.931.307/0001-71.
             </p>
             <p className="mt-3 leading-relaxed text-muted-foreground">Belo Horizonte: R. Martim de Carvalho, 703 - 6° andar - Santo Agostinho, Belo Horizonte - MG, 30190-094.</p>
-            <p className="mt-3 leading-relaxed text-muted-foreground">Betim: v. Gov. Valadares, 540 - Centro, Betim - MG, 32600-126.</p>
+            <p className="mt-3 leading-relaxed text-muted-foreground">Betim: Avenida Governador Valadares, 540 - Centro, Betim - MG, 32600-126.</p>
             <p className="mt-3 leading-relaxed text-muted-foreground">Contato comercial: <a href="mailto:comercial@salubrita.com.br" className="underline">comercial@salubrita.com.br</a> • <a href="tel:+553195095646" className="underline">(31) 9509-5646</a>.</p>
           </section>
 
