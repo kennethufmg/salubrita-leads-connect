@@ -4,5 +4,7 @@
 - [x] Gerar e inserir imagens clínicas (hero e atendimento)
 - [x] Atualizar a política de privacidade para os novos campos do formulário
 - [x] Validar visualmente a landing em desktop e celular
-- [ ] Preencher os dados pendentes marcados como [PREENCHER] (depende do cliente)
+- [x] Atualizar indicadores, agendamento, clínicas próprias, dados institucionais e contatos; remover depoimentos
+- [ ] Preencher os demais dados marcados como [PREENCHER] (responsável técnico, exames, pagamento, condições e privacidade; depende do cliente)
+- [x] Atualizar e verificar todos os botões de WhatsApp com o novo número confirmado
 - [ ] Ocultar o selo "Made with Lovable" (requer plano Pro)

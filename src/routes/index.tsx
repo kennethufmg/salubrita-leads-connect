@@ -19,7 +19,7 @@ import logoAsset from "@/assets/salubrita-logo.webp.asset.json";
 import clinicImg from "@/assets/atendimento-clinica.jpg";
 
 function waLink(message: string) {
-  return `https://wa.me/553131669006?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/553195095646?text=${encodeURIComponent(message)}`;
 }
 
 const WHATSAPP_URL = waLink(
@@ -300,14 +300,12 @@ function CoverageSection() {
           <img src={clinicImg} alt="Atendimento em clínica ocupacional parceira" width={1008} height={800} loading="lazy" className="aspect-[5/4] w-full rounded-2xl object-cover shadow-xl" />
           <div className="mt-5 rounded-xl border border-brand-teal/30 bg-card p-5 shadow-sm">
             <p className="text-xs font-bold text-brand-teal uppercase">Onde atendemos</p>
-            <h3 className="mt-1 text-xl font-extrabold text-foreground">Rede de clínicas parceiras</h3>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Atendimento direto em Minas Gerais e cobertura nos demais estados por meio de clínicas parceiras selecionadas.</p>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {["Minas Gerais", "[PREENCHER: nome do estado]", "[PREENCHER: nome do estado]", "[PREENCHER: nome do estado]"].map((uf, i) => (
-                <li key={i} className="rounded-md bg-brand-tint px-3 py-1 text-xs font-bold text-brand-teal-deep">{uf}</li>
-              ))}
+            <h3 className="mt-1 text-xl font-extrabold text-foreground">Clínicas próprias em Belo Horizonte e Betim</h3>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Realize os exames ocupacionais da sua equipe nas nossas unidades próprias.</p>
+            <ul className="mt-4 space-y-3 text-sm leading-relaxed text-muted-foreground">
+              <li><strong className="text-brand-teal-deep">Belo Horizonte:</strong> R. Martim de Carvalho, 703 - 6° andar - Santo Agostinho, Belo Horizonte - MG, 30190-094</li>
+              <li><strong className="text-brand-teal-deep">Betim:</strong> v. Gov. Valadares, 540 - Centro, Betim - MG, 32600-126</li>
             </ul>
-            <p className="mt-3 text-xs text-muted-foreground">[PREENCHER: critério de seleção das clínicas parceiras]</p>
           </div>
         </div>
         <div>
@@ -348,7 +346,7 @@ function FAQ() {
     ["Como funciona o pagamento?", "O pagamento é feito por exame realizado, com preço competitivo. [PREENCHER: forma de pagamento e prazo de faturamento]."],
     ["É necessário assinar contrato de fidelidade?", "[PREENCHER: sim/não, condições contratuais da parceria]."],
     ["Quais exames a clínica parceira realiza?", "Exames admissionais, periódicos, de retorno ao trabalho, de mudança de função e demissionais, com emissão de ASO, além de exames complementares conforme a função, como audiometria e acuidade visual. [PREENCHER: lista completa de exames disponíveis]."],
-    ["Qual o prazo para agendamento dos exames?", "[PREENCHER: prazo médio de agendamento]."],
+    ["Qual o prazo para agendamento dos exames?", "Sistema automatizado para agendamento, saiba o dia e horário do atendimento no momento da solicitação."],
     ["Em quanto tempo sai o resultado e o ASO?", "[PREENCHER: prazo de emissão do ASO e dos resultados de exames complementares]."],
     ["A clínica atende fora de Minas Gerais?", "Sim. O atendimento direto é realizado em Minas Gerais e, nos demais estados, por rede de clínicas parceiras. [PREENCHER: critério de seleção das clínicas parceiras]."],
     ["Qual o valor dos exames?", "O valor varia conforme o tipo de exame e a função do colaborador. [PREENCHER: faixa de preço ou tabela de valores, se desejado]."],
@@ -426,8 +424,8 @@ function FinalCTA() {
           <p className="mt-3 text-primary-foreground/85">Resposta rápida, sem compromisso.</p>
           <div className="mt-7 flex flex-col items-start gap-3">
             <WhatsAppButton href={NO_FEE_WHATSAPP_URL} label="Chamar no WhatsApp" />
-            <a href="tel:+553131669006" className="inline-flex items-center gap-2 font-bold hover:text-brand-yellow"><Phone className="h-4 w-4" /> Ligar: (31) 3166-9006</a>
-            <span className="inline-flex items-center gap-2 font-bold"><Mail className="h-4 w-4" /> [PREENCHER: e-mail comercial]</span>
+            <a href="tel:+553195095646" className="inline-flex items-center gap-2 font-bold hover:text-brand-yellow"><Phone className="h-4 w-4" /> Ligar: (31) 9509-5646</a>
+            <a href="mailto:comercial@salubrita.com.br" className="inline-flex items-center gap-2 font-bold hover:text-brand-yellow"><Mail className="h-4 w-4" /> comercial@salubrita.com.br</a>
           </div>
         </div>
 
@@ -470,12 +468,16 @@ function Footer() {
   return (
     <footer className="bg-brand-teal-deep py-10 text-primary-foreground">
       <div className="mx-auto grid max-w-6xl gap-7 px-4 text-center sm:px-6 md:grid-cols-3 md:text-left">
-        <div><Wordmark /><p className="mt-4 text-sm text-primary-foreground/70">Belo Horizonte • MG — atendimento direto em Minas Gerais e, nos demais estados, por rede de clínicas parceiras</p></div>
+        <div><Wordmark /><p className="mt-4 text-sm text-primary-foreground/70">Clínicas próprias em Belo Horizonte e Betim • MG</p></div>
         <div className="text-sm leading-relaxed text-primary-foreground/75">
-          <p>[PREENCHER: razão social]</p><p>CNPJ: [PREENCHER: CNPJ]</p><p>[PREENCHER: endereço completo]</p><p>[PREENCHER: e-mail comercial]</p>
+          <p>Salubritá Saúde e Segurança no Trabalho LTDA</p>
+          <p>CNPJ: 18.931.307/0001-71</p>
+          <p className="mt-3"><strong>Belo Horizonte:</strong> R. Martim de Carvalho, 703 - 6° andar - Santo Agostinho, Belo Horizonte - MG, 30190-094</p>
+          <p className="mt-3"><strong>Betim:</strong> v. Gov. Valadares, 540 - Centro, Betim - MG, 32600-126</p>
+          <a href="mailto:comercial@salubrita.com.br" className="mt-3 inline-block break-all hover:text-brand-yellow">comercial@salubrita.com.br</a>
         </div>
         <div className="flex flex-col items-center gap-2 text-sm md:items-end">
-          <a href="tel:+553131669006" className="font-bold hover:text-brand-yellow">(31) 3166-9006</a>
+          <a href="tel:+553195095646" className="font-bold hover:text-brand-yellow">(31) 9509-5646</a>
           <a href="https://salubrita.com.br" target="_blank" rel="noopener noreferrer" className="font-bold hover:text-brand-yellow">salubrita.com.br</a>
           <Link to="/privacidade" className="font-bold hover:text-brand-yellow">Política de Privacidade</Link>
         </div>
@@ -494,12 +496,11 @@ function FloatingWhatsApp() {
 
 function SocialProof() {
   const indicators = [
-    ["[PREENCHER: nº]", "empresas atendidas"],
-    ["[PREENCHER: nº]", "exames ocupacionais realizados por mês"],
-    ["Até [PREENCHER: horas/dias]", "para responder sua solicitação"],
-    ["Nota [PREENCHER]", "no Google"],
+    ["+ de 350", "empresas atendidas"],
+    ["+ de 1665", "exames ocupacionais realizados por mês"],
+    ["Sistema automatizado para agendamento", "saiba o dia e horário do atendimento no momento da solicitação."],
+    ["Nota 4,4", "no Google"],
   ];
-  const testimonials = [1, 2, 3];
   return (
     <section aria-labelledby="prova-social" className="bg-brand-tint-blue/40 py-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
@@ -512,14 +513,6 @@ function SocialProof() {
             </div>
           ))}
         </div>
-        <div className="mt-8 grid gap-5 md:grid-cols-3">
-          {testimonials.map((n) => (
-            <figure key={n} className="rounded-xl border border-border bg-card p-6 shadow-sm">
-              <blockquote className="leading-relaxed text-foreground">“[PREENCHER: frase de depoimento]”</blockquote>
-              <figcaption className="mt-4 text-sm"><span className="block font-bold text-brand-teal-deep">[PREENCHER: nome da empresa]</span><span className="text-muted-foreground">[PREENCHER: setor]</span></figcaption>
-            </figure>
-          ))}
-        </div>
       </div>
     </section>
   );
@@ -528,7 +521,7 @@ function SocialProof() {
 function TrustSeals() {
   const seals = [
     "Responsável técnico: [PREENCHER: nome e CRM]",
-    "Clínica parceira credenciada [PREENCHER: órgão/credenciamento]",
+    "Clínicas próprias em Belo Horizonte e Betim",
     "Dados de saúde tratados conforme a LGPD",
   ];
   return (
