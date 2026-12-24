@@ -14,9 +14,9 @@ import {
   Zap,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroImg from "@/assets/hero-clinica.jpg";
+import heroAsset from "@/assets/salubrita-atendimento.webp.asset.json";
 import logoAsset from "@/assets/salubrita-logo.webp.asset.json";
-import clinicImg from "@/assets/atendimento-clinica.jpg";
+import clinicAsset from "@/assets/salubrita-recepcao.jpg.asset.json";
 
 function waLink(message: string) {
   return `https://wa.me/553195095646?text=${encodeURIComponent(message)}`;
@@ -156,8 +156,7 @@ function Hero() {
 
         <div className="relative mx-auto w-full max-w-xl lg:mx-0">
           <div className="relative aspect-[5/4] overflow-hidden rounded-2xl bg-muted shadow-2xl">
-            {/* [PREENCHER: substituir por foto real da clínica parceira] — profissional de saúde realizando exame ocupacional */}
-            <img src={heroImg} alt="Profissional de saúde realizando exame ocupacional em ambiente clínico" width={1200} height={960} className="h-full w-full object-cover" />
+            <img src={heroAsset.url} alt="Atendimento com pessoas na recepção da Salubritá" width={1360} height={905} fetchPriority="high" className="h-full w-full object-cover" />
             <div className="absolute inset-x-0 bottom-0 bg-brand-teal-deep/90 p-5 text-primary-foreground">
               <p className="font-display text-lg font-bold">Sem mensalidade</p>
               <p className="mt-1 text-sm text-primary-foreground/80">Pague somente pelos exames realizados, sem taxa fixa.</p>
@@ -296,8 +295,7 @@ function CoverageSection() {
     <section className="bg-background py-16 lg:py-24">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
-          {/* [PREENCHER: substituir por foto real da clínica parceira] — ambiente de recepção/consultório da clínica */}
-          <img src={clinicImg} alt="Atendimento em clínica ocupacional parceira" width={1008} height={800} loading="lazy" className="aspect-[5/4] w-full rounded-2xl object-cover shadow-xl" />
+          <img src={clinicAsset.url} alt="Recepção e estrutura da clínica Salubritá" width={1920} height={1277} loading="lazy" className="aspect-[5/4] w-full rounded-2xl object-cover shadow-xl" />
           <div className="mt-5 rounded-xl border border-brand-teal/30 bg-card p-5 shadow-sm">
             <p className="text-xs font-bold text-brand-teal uppercase">Onde atendemos</p>
             <h3 className="mt-1 text-xl font-extrabold text-foreground">Clínicas próprias em Belo Horizonte e Betim</h3>
