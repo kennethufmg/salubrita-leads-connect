@@ -341,15 +341,14 @@ function FAQ() {
   const faqs = [
     ["Quais exames são exigidos pela NR-07 (PCMSO)?", "A NR-07 exige que o PCMSO da empresa preveja exame admissional, periódico, de retorno ao trabalho, de mudança de função e demissional, conforme os riscos da atividade, com emissão do ASO em cada um deles. A clínica parceira da Salubritá realiza todos esses exames e cuida da emissão correta do ASO."],
     ["Existe mensalidade ou taxa de adesão à parceria?", "Não. A parceria não tem mensalidade nem taxa de adesão: sua empresa paga apenas pelos exames realizados, quando forem realizados."],
-    ["Como funciona o pagamento?", "O pagamento é feito por exame realizado, com preço competitivo. [PREENCHER: forma de pagamento e prazo de faturamento]."],
-    ["É necessário assinar contrato de fidelidade?", "[PREENCHER: sim/não, condições contratuais da parceria]."],
-    ["Quais exames a clínica parceira realiza?", "Exames admissionais, periódicos, de retorno ao trabalho, de mudança de função e demissionais, com emissão de ASO, além de exames complementares conforme a função, como audiometria e acuidade visual. [PREENCHER: lista completa de exames disponíveis]."],
-    ["Qual o prazo para agendamento dos exames?", "Sistema automatizado para agendamento, saiba o dia e horário do atendimento no momento da solicitação."],
-    ["Em quanto tempo sai o resultado e o ASO?", "[PREENCHER: prazo de emissão do ASO e dos resultados de exames complementares]."],
+    ["Como funciona o pagamento?", "O pagamento é feito por boleto ou PIX, apenas pelos exames realizados."],
+    ["É necessário assinar contrato?", "Sim. O contrato é assinado para firmar a prestação de serviços, mas sem multa ou mensalidade."],
+    ["Quais exames a clínica parceira realiza?", "Realizamos diversos exames na clínica. Para ter acesso à lista completa ou consultar a disponibilidade, solicite as informações ou envie sua lista de exames ao nosso time comercial."],
+    ["Qual o prazo para agendamento dos exames?", "Pelo portal de serviços, você acessa diretamente nossa agenda e sabe o dia e horário do atendimento no momento da solicitação."],
+    ["Em quanto tempo sai o resultado e o ASO?", "O tempo de liberação do ASO depende dos exames complementares. Para exame clínico, a liberação ocorre no mesmo dia. Para os demais exames, nossa equipe envia o SLA (prazo de entrega) de cada exame."],
     ["A clínica atende fora de Minas Gerais?", "Sim. O atendimento direto é realizado em Minas Gerais e, nos demais estados, por rede de clínicas parceiras. [PREENCHER: critério de seleção das clínicas parceiras]."],
-    ["Qual o valor dos exames?", "O valor varia conforme o tipo de exame e a função do colaborador. [PREENCHER: faixa de preço ou tabela de valores, se desejado]."],
-    ["Como a empresa acompanha os vencimentos dos exames periódicos?", "[PREENCHER: se há controle/alerta de vencimento oferecido pela Salubritá]."],
-    ["Como solicito um exame para um colaborador?", "Basta enviar uma solicitação pelo WhatsApp com os dados do colaborador e a função. A equipe organiza o agendamento na clínica parceira."],
+    ["Qual o valor dos exames?", "Os valores dos exames são enviados pelo nosso time comercial. Entre em contato para consultar os preços e solicitar uma proposta."],
+    ["Como solicito um exame para um colaborador?", "A solicitação de agendamento de exames é feita pelo portal de serviços, de forma rápida e prática, com acesso direto à nossa agenda."],
   ];
   return (
     <section id="duvidas" className="bg-background py-16 lg:py-24">
@@ -518,7 +517,6 @@ function SocialProof() {
 
 function TrustSeals() {
   const seals = [
-    "Responsável técnico: [PREENCHER: nome e CRM]",
     "Clínicas próprias em Belo Horizonte e Betim",
     "Dados de saúde tratados conforme a LGPD",
   ];

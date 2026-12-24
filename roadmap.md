@@ -5,6 +5,7 @@
 - [x] Atualizar a política de privacidade para os novos campos do formulário
 - [x] Validar visualmente a landing em desktop e celular
 - [x] Atualizar indicadores, agendamento, clínicas próprias, dados institucionais e contatos; remover depoimentos
-- [ ] Preencher os demais dados marcados como [PREENCHER] (responsável técnico, exames, pagamento, condições e privacidade; depende do cliente)
+- [x] Preencher condições de pagamento, contrato, consulta de exames, prazos do ASO e preços; informar agendamento pelo portal e remover os itens solicitados
+- [ ] Preencher os demais dados marcados como [PREENCHER] (cobertura fora de MG e privacidade; depende do cliente)
 - [x] Atualizar e verificar todos os botões de WhatsApp com o novo número confirmado
 - [ ] Ocultar o selo "Made with Lovable" (requer plano Pro)
